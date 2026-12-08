@@ -1,0 +1,1240 @@
+{
+"syl": {
+"ab": [
+"ab",
+"hab"
+],
+"ac": [
+"ac",
+"aque"
+],
+"ad": [
+"ad"
+],
+"af": [],
+"ag": [
+"ag"
+],
+"al": [
+"al",
+"halle",
+"halles"
+],
+"am": [
+"am",
+"ames",
+"ham",
+"âme",
+"âmes"
+],
+"ap": [
+"ap"
+],
+"ar": [
+"ar",
+"are"
+],
+"as": [
+"as"
+],
+"at": [
+"at"
+],
+"av": [
+"av",
+"ave",
+"have"
+],
+"az": [],
+"ba": [
+"ba",
+"bas",
+"bat",
+"bah",
+"bât"
+],
+"be": [
+"be",
+"bœufs"
+],
+"bi": [
+"bi",
+"bis",
+"bie",
+"bies"
+],
+"bla": [
+"bla"
+],
+"bli": [],
+"bo": [
+"bo",
+"bos",
+"bot",
+"beau",
+"beaux"
+],
+"bra": [
+"bras"
+],
+"bri": [
+"bris",
+"brie",
+"bry"
+],
+"bro": [
+"bro",
+"braux"
+],
+"bu": [
+"bu",
+"bus",
+"but",
+"bue"
+],
+"bé": [
+"bé",
+"bée",
+"ber",
+"bai"
+],
+"ca": [
+"ca",
+"cas",
+"cat",
+"cà",
+"ka"
+],
+"cla": [
+"cla",
+"clas"
+],
+"clo": [
+"clos",
+"claux",
+"clôt"
+],
+"co": [
+"co",
+"cos",
+"cot",
+"cau",
+"caux"
+],
+"cra": [
+"cra",
+"cras",
+"kra"
+],
+"cri": [
+"cri",
+"cris",
+"crie",
+"cries",
+"crient"
+],
+"cro": [
+"cro",
+"cros",
+"crot",
+"crau"
+],
+"cru": [
+"cru",
+"crus",
+"crut",
+"crue",
+"crues"
+],
+"cu": [
+"cu"
+],
+"da": [
+"da",
+"das"
+],
+"de": [
+"de",
+"deu",
+"deux"
+],
+"di": [
+"di",
+"dis",
+"dit",
+"die"
+],
+"do": [
+"do",
+"dos",
+"dot",
+"daux"
+],
+"dra": [
+"dra"
+],
+"dri": [],
+"dro": [],
+"du": [
+"du",
+"dus",
+"dut",
+"due",
+"dues"
+],
+"dé": [
+"dé",
+"dés",
+"der"
+],
+"fa": [
+"fa",
+"fas",
+"fat"
+],
+"fe": [
+"fe",
+"feu",
+"feux"
+],
+"fi": [
+"fi",
+"fis",
+"fit",
+"fie",
+"fies"
+],
+"fla": [
+"flat"
+],
+"fli": [
+"fly",
+"flies"
+],
+"flo": [
+"flo",
+"flot"
+],
+"flu": [],
+"fo": [
+"fo",
+"fos",
+"fau",
+"faux",
+"fô"
+],
+"fra": [
+"fra"
+],
+"fri": [
+"fri",
+"fry"
+],
+"fro": [
+"fro",
+"fros",
+"frot"
+],
+"fru": [],
+"fu": [
+"fu",
+"fus",
+"fut",
+"fût"
+],
+"fé": [
+"fé",
+"fée",
+"fées",
+"fer",
+"fez"
+],
+"ga": [
+"ga"
+],
+"gla": [
+"glas"
+],
+"glo": [],
+"go": [
+"go",
+"got",
+"gau"
+],
+"gra": [
+"gra",
+"gras",
+"grat"
+],
+"gri": [
+"gri",
+"gris",
+"gry"
+],
+"gro": [
+"gro",
+"gros"
+],
+"gru": [
+"grue",
+"grues"
+],
+"gu": [
+"gu",
+"gue"
+],
+"ic": [
+"ic",
+"hic"
+],
+"if": [
+"if"
+],
+"ig": [],
+"il": [
+"il",
+"ile",
+"ille",
+"iles"
+],
+"im": [
+"im",
+"ime"
+],
+"ip": [
+"ip",
+"hip"
+],
+"ir": [],
+"is": [
+"is",
+"isse",
+"ice",
+"hisse",
+"his"
+],
+"it": [
+"it",
+"hitte"
+],
+"iv": [
+"iv",
+"yves"
+],
+"iz": [],
+"la": [
+"la",
+"las",
+"lat",
+"là"
+],
+"le": [
+"le",
+"leu"
+],
+"li": [
+"li",
+"lis",
+"lit",
+"lie",
+"ly"
+],
+"lo": [
+"lo",
+"los",
+"lot",
+"lô"
+],
+"lu": [
+"lu",
+"lus",
+"lut",
+"lue",
+"lues"
+],
+"lé": [
+"lé",
+"lés",
+"lée",
+"ler",
+"lez"
+],
+"ma": [
+"ma",
+"mas",
+"mat",
+"mât"
+],
+"me": [
+"me",
+"meu",
+"meux"
+],
+"mi": [
+"mi",
+"mis",
+"mit",
+"mie",
+"my"
+],
+"mo": [
+"mo",
+"mot",
+"meaux",
+"mau",
+"maux"
+],
+"mu": [
+"mu",
+"mus",
+"mue",
+"mues"
+],
+"mé": [
+"mé",
+"mées",
+"mer",
+"mai"
+],
+"ob": [
+"ob",
+"aube",
+"aubes"
+],
+"oc": [
+"oc",
+"ok",
+"hoc",
+"auc"
+],
+"od": [
+"odes",
+"aude"
+],
+"of": [
+"of",
+"off",
+"hof",
+"auf"
+],
+"og": [],
+"ol": [
+"ol"
+],
+"om": [
+"om",
+"home",
+"homme",
+"hommes"
+],
+"op": [
+"op",
+"hope",
+"hop"
+],
+"or": [
+"or",
+"horre",
+"aur",
+"aures"
+],
+"os": [
+"os",
+"aus",
+"hausse",
+"hausses"
+],
+"ot": [
+"ot",
+"hotte",
+"hottes",
+"aute",
+"aut"
+],
+"ov": [
+"hove"
+],
+"oz": [
+"ose",
+"oses"
+],
+"pa": [
+"pa",
+"pas",
+"pat"
+],
+"pe": [
+"pe",
+"peu",
+"peux"
+],
+"pi": [
+"pi",
+"pis",
+"pie",
+"py",
+"pies"
+],
+"pla": [
+"pla",
+"plat"
+],
+"pli": [
+"pli",
+"plis",
+"plie",
+"plies",
+"plient"
+],
+"plo": [
+"plo",
+"plô"
+],
+"po": [
+"po",
+"pos",
+"pot",
+"peau",
+"peaux"
+],
+"pra": [
+"pra",
+"prat"
+],
+"pri": [
+"pri",
+"pris",
+"prit",
+"prie",
+"pries"
+],
+"pro": [
+"pro",
+"pros",
+"prot"
+],
+"pu": [
+"pu",
+"pus",
+"put",
+"pue",
+"pues"
+],
+"pé": [
+"pé",
+"per"
+],
+"ra": [
+"ra",
+"ras",
+"rat",
+"rah"
+],
+"re": [
+"re",
+"reux"
+],
+"ri": [
+"ri",
+"ris",
+"rit",
+"rie",
+"rient"
+],
+"ro": [
+"ro",
+"ros",
+"rot",
+"reau",
+"raux"
+],
+"ru": [
+"ru",
+"rus",
+"rue",
+"rues"
+],
+"ré": [
+"ré",
+"rer",
+"rez",
+"rai"
+],
+"sa": [
+"sa",
+"sas"
+],
+"se": [
+"se"
+],
+"si": [
+"si",
+"sit",
+"sy"
+],
+"so": [
+"so",
+"sot",
+"seau",
+"seaux",
+"sau"
+],
+"su": [
+"su",
+"sus",
+"sut",
+"sue",
+"sues"
+],
+"sé": [
+"sé",
+"sées",
+"ser",
+"sai"
+],
+"ta": [
+"ta",
+"tas",
+"tat",
+"that"
+],
+"te": [
+"te",
+"the"
+],
+"ti": [
+"ti",
+"tit",
+"ty",
+"tient",
+"this"
+],
+"to": [
+"to",
+"tot",
+"teau",
+"tau",
+"taux"
+],
+"tra": [
+"tra"
+],
+"tri": [
+"tri",
+"trie",
+"trient"
+],
+"tro": [
+"tro",
+"trot"
+],
+"tu": [
+"tu",
+"tus",
+"tut",
+"tue",
+"tues"
+],
+"té": [
+"té",
+"ter",
+"tai",
+"thé",
+"thés"
+],
+"uf": [
+"uf"
+],
+"ul": [
+"ul"
+],
+"um": [
+"um",
+"hume",
+"hum"
+],
+"ur": [
+"ur",
+"hur"
+],
+"us": [
+"us",
+"uce"
+],
+"va": [
+"va",
+"vas"
+],
+"ve": [
+"ve",
+"veu",
+"veux"
+],
+"vi": [
+"vi",
+"vis",
+"vit",
+"vie",
+"vies"
+],
+"vo": [
+"vo",
+"vos",
+"vot",
+"veau",
+"veaux"
+],
+"vra": [],
+"vri": [],
+"vro": [],
+"vu": [
+"vu",
+"vus",
+"vue",
+"vues"
+],
+"vé": [
+"vé",
+"ver",
+"vai"
+],
+"za": [
+"za"
+],
+"ze": [
+"ze"
+],
+"zi": [
+"zi"
+],
+"zo": [
+"zo",
+"zôt"
+],
+"zu": [
+"zut"
+],
+"zé": []
+},
+"mot": {
+"abri": [
+"abri"
+],
+"ami": [
+"ami"
+],
+"arbre": [
+"arbre"
+],
+"avale": [
+"avale"
+],
+"azur": [
+"azur"
+],
+"bali": [
+"bali"
+],
+"balle": [
+"balle"
+],
+"bobo": [
+"bobo"
+],
+"bol": [
+"bol"
+],
+"brave": [
+"brave"
+],
+"bravo": [
+"bravo"
+],
+"bulle": [
+"bulle"
+],
+"bus": [
+"bus"
+],
+"bébé": [
+"bébé"
+],
+"cacao": [
+"cacao"
+],
+"café": [
+"café"
+],
+"car": [
+"car"
+],
+"carotte": [
+"carotte"
+],
+"carré": [
+"carré"
+],
+"cave": [
+"cave"
+],
+"clé": [
+"clé"
+],
+"coco": [
+"coco"
+],
+"cola": [
+"cola"
+],
+"colle": [
+"colle"
+],
+"cri": [
+"cri"
+],
+"cube": [
+"cube"
+],
+"dame": [
+"dame"
+],
+"date": [
+"date"
+],
+"david": [
+"david"
+],
+"dire": [
+"dire"
+],
+"dodo": [
+"dodo"
+],
+"dora": [
+"dora"
+],
+"drame": [
+"drame"
+],
+"dur": [
+"dur"
+],
+"dé": [
+"dé"
+],
+"emma": [
+"emma"
+],
+"fa": [
+"fa"
+],
+"fifi": [
+"fifi"
+],
+"figure": [
+"figure"
+],
+"fil": [
+"fil"
+],
+"file": [
+"file"
+],
+"film": [
+"film"
+],
+"filé": [
+"filé"
+],
+"folle": [
+"folle"
+],
+"forme": [
+"forme"
+],
+"fumé": [
+"fumé"
+],
+"fée": [
+"fée"
+],
+"gaby": [
+"gaby"
+],
+"gala": [
+"gala"
+],
+"garde": [
+"garde"
+],
+"gare": [
+"gare"
+],
+"golf": [
+"golf"
+],
+"gomme": [
+"gomme"
+],
+"grave": [
+"grave"
+],
+"grue": [
+"grue"
+],
+"gustave": [
+"gustave"
+],
+"idée": [
+"idée"
+],
+"il": [
+"il"
+],
+"la": [
+"la"
+],
+"lac": [
+"lac"
+],
+"lama": [
+"lama"
+],
+"lave": [
+"lave"
+],
+"lavé": [
+"lavé"
+],
+"le": [
+"le"
+],
+"libre": [
+"libre"
+],
+"lili": [
+"lili"
+],
+"lime": [
+"lime"
+],
+"lire": [
+"lire"
+],
+"lisse": [
+"lisse"
+],
+"local": [
+"local"
+],
+"lu": [
+"lu"
+],
+"léa": [
+"léa"
+],
+"légume": [
+"légume"
+],
+"ma": [
+"ma"
+],
+"mal": [
+"mal"
+],
+"malade": [
+"malade"
+],
+"malle": [
+"malle"
+],
+"mare": [
+"mare"
+],
+"mari": [
+"mari"
+],
+"marie": [
+"marie"
+],
+"mars": [
+"mars"
+],
+"masse": [
+"masse"
+],
+"mi": [
+"mi"
+],
+"midi": [
+"midi"
+],
+"mimi": [
+"mimi"
+],
+"mode": [
+"mode"
+],
+"molle": [
+"molle"
+],
+"momie": [
+"momie"
+],
+"morue": [
+"morue"
+],
+"moto": [
+"moto"
+],
+"mule": [
+"mule"
+],
+"mur": [
+"mur"
+],
+"mémé": [
+"mémé"
+],
+"ogre": [
+"ogre"
+],
+"olive": [
+"olive"
+],
+"omar": [
+"omar"
+],
+"opéra": [
+"opéra"
+],
+"os": [
+"os"
+],
+"ovale": [
+"ovale"
+],
+"palme": [
+"palme"
+],
+"papa": [
+"papa"
+],
+"papi": [
+"papi"
+],
+"pare": [
+"pare"
+],
+"patate": [
+"patate"
+],
+"petite": [
+"petite"
+],
+"pile": [
+"pile"
+],
+"pipe": [
+"pipe"
+],
+"pirate": [
+"pirate"
+],
+"polo": [
+"polo"
+],
+"pomme": [
+"pomme"
+],
+"prime": [
+"prime"
+],
+"pré": [
+"pré"
+],
+"pull": [
+"pull"
+],
+"pur": [
+"pur"
+],
+"purée": [
+"purée"
+],
+"pédale": [
+"pédale"
+],
+"pépé": [
+"pépé"
+],
+"rame": [
+"rame"
+],
+"rapide": [
+"rapide"
+],
+"rare": [
+"rare"
+],
+"raté": [
+"raté"
+],
+"ravi": [
+"ravi"
+],
+"ride": [
+"ride"
+],
+"rire": [
+"rire"
+],
+"rival": [
+"rival"
+],
+"robe": [
+"robe"
+],
+"rue": [
+"rue"
+],
+"régal": [
+"régal"
+],
+"rémi": [
+"rémi"
+],
+"sa": [
+"sa"
+],
+"sabre": [
+"sabre"
+],
+"sac": [
+"sac"
+],
+"salade": [
+"salade"
+],
+"salami": [
+"salami"
+],
+"sale": [
+"sale"
+],
+"salle": [
+"salle"
+],
+"si": [
+"si"
+],
+"sol": [
+"sol"
+],
+"solide": [
+"solide"
+],
+"sucre": [
+"sucre"
+],
+"sur": [
+"sur"
+],
+"table": [
+"table"
+],
+"tarte": [
+"tarte"
+],
+"tasse": [
+"tasse"
+],
+"tigre": [
+"tigre"
+],
+"tire": [
+"tire"
+],
+"tomate": [
+"tomate"
+],
+"tortue": [
+"tortue"
+],
+"total": [
+"total"
+],
+"tuba": [
+"tuba"
+],
+"tulipe": [
+"tulipe"
+],
+"tutu": [
+"tutu"
+],
+"va": [
+"va"
+],
+"valérie": [
+"valérie"
+],
+"victor": [
+"victor"
+],
+"vide": [
+"vide"
+],
+"vie": [
+"vie"
+],
+"vif": [
+"vif"
+],
+"vite": [
+"vite"
+],
+"vive": [
+"vive"
+],
+"vol": [
+"vol"
+],
+"vole": [
+"vole"
+],
+"vu": [
+"vu"
+],
+"vélo": [
+"vélo"
+],
+"zara": [
+"zara"
+],
+"zola": [
+"zola"
+],
+"zorro": [
+"zorro"
+],
+"zoé": [
+"zoé"
+],
+"zéro": [
+"zéro"
+],
+"école": [
+"école"
+],
+"ému": [
+"ému"
+],
+"épi": [
+"épi"
+],
+"été": [
+"été"
+]
+}
+}

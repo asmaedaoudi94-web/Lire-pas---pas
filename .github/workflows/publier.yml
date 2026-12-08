@@ -1,0 +1,47 @@
+name: Publier l'appli
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  construire:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Modèle de reconnaissance vocale en français (Vosk, petit modèle)
+        run: |
+          curl -sSL -o /tmp/modele.zip https://alphacephei.com/vosk/models/vosk-model-small-fr-0.22.zip
+          cd /tmp && unzip -q modele.zip
+          tar -C /tmp -czf $GITHUB_WORKSPACE/site/model/fr.tar.gz vosk-model-small-fr-0.22
+          ls -la $GITHUB_WORKSPACE/site/model/
+      - name: Écritures connues du modèle, et test sur les syllabes enregistrées
+        run: |
+          sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q vosk
+          python3 tools/orthographes.py /tmp/vosk-model-small-fr-0.22 site/js/contenu.js site/model/orthographes.json | tee -a $GITHUB_STEP_SUMMARY
+          python3 tools/evaluer.py /tmp/vosk-model-small-fr-0.22 site | tee -a $GITHUB_STEP_SUMMARY
+      - name: Liste des fichiers gardés hors ligne
+        run: python3 tools/construire.py site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  publier:
+    needs: construire
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
+      - id: deploiement
+        uses: actions/deploy-pages@v4

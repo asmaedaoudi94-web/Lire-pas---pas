@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lire pas à pas</title>
+<meta name="theme-color" content="#ffc93c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icone-192.png">
+<link rel="apple-touch-icon" href="icons/icone-192.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="band top"><div class="wrap"><h1>Lire pas à pas</h1><div id="qui"></div></div></header>
+<main class="band"><div class="wrap">
+
+<section id="v-connexion" hidden>
+  <h2>Connecter cette tablette à la classe</h2>
+  <form id="f-connexion" class="carte-form">
+    <p style="margin:0">À faire une seule fois par tablette, par l'enseignante. Ensuite, la tablette reste connectée et partage le suivi avec toute la classe.</p>
+    <div><label for="c-email">E-mail du compte de la classe</label><input id="c-email" type="email" autocomplete="username"></div>
+    <div><label for="c-mdp">Mot de passe</label><input id="c-mdp" type="password" autocomplete="current-password"></div>
+    <button class="gros">Connecter la tablette</button>
+    <p class="msg" id="m-connexion"></p>
+  </form>
+</section>
+
+<section id="v-eleves" hidden>
+  <div id="prep" class="prep" hidden></div>
+  <h2>Qui lit aujourd'hui ?</h2>
+  <div id="liste" class="eleves"></div>
+  <form id="ajout"><label for="nom">Ajouter un élève</label><div class="row"><input id="nom" maxlength="20" autocomplete="off" placeholder="Prénom"><button class="gros">Ajouter</button></div></form>
+  <p class="note">Pour respecter la vie privée des enfants, n'écrivez que le prénom (ou un surnom).</p>
+  <button class="gros alt" id="b-suivi">Espace enseignant</button>
+  <p class="note" id="n-mode"></p>
+</section>
+
+<section id="v-code" hidden>
+  <button class="retour" data-go="eleves">← Les élèves</button>
+  <h2>Espace enseignant</h2>
+  <form id="f-code"><label for="code" id="l-code"></label><div class="row"><input id="code" type="password" inputmode="numeric" maxlength="8" autocomplete="off"><button class="gros">Entrer</button></div></form>
+  <p class="msg" id="m-code"></p>
+  <button type="button" class="lienbtn" id="b-oubli" hidden>Code oublié ?</button>
+  <form id="f-oubli" class="oubli" hidden>
+    <p id="t-oubli"></p>
+    <label for="calc" id="l-calc"></label>
+    <div class="row"><input id="calc" autocomplete="off"><button class="gros">Effacer le code</button><button type="button" class="gros alt" id="b-annul">Annuler</button></div>
+    <p class="msg" id="m-oubli"></p>
+  </form>
+</section>
+
+<section id="v-suivi" hidden>
+  <button class="retour" data-go="eleves">← Les élèves</button>
+  <h2>Suivi de la classe</h2>
+  <div class="tab"><table><thead><tr><th>Élève</th><th>Étape actuelle</th><th>Séances</th><th>Dernière séance</th><th>À retravailler</th><th></th></tr></thead><tbody id="t-suivi"></tbody></table></div>
+  <div class="outils">
+    <button class="gros" id="b-pdf">Télécharger le rapport PDF</button>
+    <button class="gros alt" id="b-test">Tester le micro</button>
+    <button class="gros alt" id="b-deco" hidden>Déconnecter cette tablette</button>
+  </div>
+  <p class="msg" id="m-pdf"></p>
+</section>
+
+<section id="v-test" hidden>
+  <button class="retour" id="r-test">← Suivi de la classe</button>
+  <h2>Tester le micro</h2>
+  <p>Faites lire chaque syllabe ou mot, avec le micro de la tablette puis avec celui de Chrome. On voit ainsi lequel comprend le mieux les enfants. Rien n'est enregistré dans le suivi.</p>
+  <div class="row"><label for="test-niv" style="margin:0">Étape :</label><select id="test-niv"></select></div>
+  <p class="bilan-test" id="test-bilan"></p>
+  <div id="test-grille" class="test-grille"></div>
+</section>
+
+<section id="v-chemin" hidden>
+  <h2 id="t-chemin"></h2>
+  <ol id="chemin" class="chemin"></ol>
+  <p class="note">Une lettre s'ouvre après 8 bonnes lectures sur 10. Un bilan arrive après chaque groupe de 3 consonnes.</p>
+</section>
+
+<section id="v-intro" hidden>
+  <button class="retour" data-go="chemin">← Le chemin</button>
+  <div class="intro">
+    <button id="grande" class="grande" aria-label="Écouter le son"></button>
+    <div><h2 id="i-titre"></h2><p id="i-texte"></p><div id="i-ex" class="ex"></div><button id="go" class="gros">Commencer</button></div>
+  </div>
+</section>
+
+<section id="v-exo" hidden>
+  <div class="barre"><button class="retour" data-go="chemin">← Quitter</button><div id="points" class="points"></div></div>
+  <p id="consigne" class="consigne"></p>
+  <div id="carte" class="carte"></div>
+  <div id="actions" class="actions"></div>
+</section>
+
+<section id="v-fin" hidden>
+  <div class="fin"><div id="f-score" class="score"></div><h2 id="f-titre"></h2><p id="f-texte"></p>
+  <div class="row"><button id="refaire" class="gros alt">Recommencer</button><button class="gros" data-go="chemin">Le chemin</button></div></div>
+</section>
+
+</div></main>
+<script src="vendor/jspdf.umd.min.js" defer></script>
+<script src="js/app.js" type="module"></script>
+</body>
+</html>
