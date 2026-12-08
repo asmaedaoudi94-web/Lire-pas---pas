@@ -4,7 +4,7 @@
 import { FIREBASE, CLASSE } from './config.js';
 
 const CLE_LOCALE = 'lire-pas-a-pas-v2';
-export const store = { eleves: [], pin: null, mode: FIREBASE ? 'enligne' : 'local' };
+export const store = { eleves: [], pin: null, mode: FIREBASE ? 'enligne' : 'local', connecte: !FIREBASE };
 const ecouteurs = [];
 export const surChangement = f => ecouteurs.push(f);
 const prevenir = () => ecouteurs.forEach(f => { try { f() } catch (e) { console.error(e) } });
@@ -38,7 +38,7 @@ export async function demarrer() {
     let premier = true;
     fb.onAuthStateChanged(auth, u => {
       abonnements.forEach(f => f()); abonnements = [];
-      store.eleves = []; store.pin = null;
+      store.eleves = []; store.pin = null; store.connecte = !!u;
       if (u) abonner();
       if (premier) { premier = false; res({ connecte: !!u }) } else prevenir();
     });

@@ -410,10 +410,9 @@ $('f-connexion').addEventListener('submit', async ev => {
 });
 
 // ---------- Rafraîchir l'écran quand les données changent (autre tablette, connexion…) ----------
-let connecte = false;
 D.surChangement(() => {
-  const etaitConnecte = connecte;
-  connecte = store.mode === 'local' || !!(D.store && document.body.dataset.connecte === '1');
+  if (!store.connecte) { if (vueCourante !== 'connexion') { arreter(); vue('connexion') } return }
+  if (vueCourante === 'connexion') return eleve() ? vue('chemin') : eleves();
   if (vueCourante === 'eleves') eleves();
   else if (vueCourante === 'suivi') tableSuivi();
   else if (vueCourante === 'chemin') chemin();
@@ -424,10 +423,6 @@ async function lancer() {
   const { connecte } = await D.demarrer();
   if (!connecte) { vue('connexion'); }
   else if (eleve()) vue('chemin'); else eleves();
-  if (store.mode === 'enligne') {
-    // Si la tablette se connecte ou se déconnecte, on change d'écran.
-    D.surChangement(() => { });
-  }
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => { });
   M.preparerVosk();
 }
